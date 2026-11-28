@@ -147,7 +147,7 @@ chat_response = client.chat.create(
 )
 ```
 
-For a more detailed example, see the chat [examples](examples/studio/chat.py).
+For a more detailed example, see the chat [examples](examples/studio/chat/).
 
 ### Completion
 
